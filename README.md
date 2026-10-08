@@ -2,7 +2,7 @@
 
 ### Desarrollador de Software | ASP.NET Core | JavaScript
 
-Próximo egresado de **Ingeniería en Sistemas Computacionales** enfocado en el desarrollo de **aplicaciones web modernas** utilizando **ASP.NET Core, C# y JavaScript**.  
+Egresado de **Ingeniería en Sistemas Computacionales** enfocado en el desarrollo de **aplicaciones web modernas** utilizando **ASP.NET Core, C# y JavaScript**.  
 
 Me interesa construir sistemas completos que combinen **arquitectura backend sólida** con **interfaces web funcionales y centradas en el usuario**.
 
